@@ -1,0 +1,5 @@
+section .text
+global _start
+_start:
+	push 0x67616c66
+	
